@@ -1,0 +1,15 @@
+order_id,order_date,region,category,product,quantity,unit_price
+1001,2027-01-05,Île-de-France,Électronique,Clavier,2,49.90
+1002,2027-01-08,Auvergne-Rhône-Alpes,Électronique,Souris,3,29.90
+1003,2027-01-12,Île-de-France,Bureau,Chaise,1,149.00
+1004,2027-01-18,Occitanie,Bureau,Bureau assis-debout,1,399.00
+1005,2027-02-03,Île-de-France,Électronique,Écran 27 pouces,2,229.00
+1006,2027-02-07,Hauts-de-France,Accessoires,Sacoche ordinateur,4,39.90
+1007,2027-02-11,Auvergne-Rhône-Alpes,Bureau,Chaise,2,149.00
+1008,2027-02-15,Occitanie,Électronique,Clavier,5,49.90
+1009,2027-03-02,Île-de-France,Accessoires,Casque audio,3,89.90
+1010,2027-03-06,Hauts-de-France,Électronique,Écran 27 pouces,1,229.00
+1011,2027-03-10,Auvergne-Rhône-Alpes,Accessoires,Casque audio,2,89.90
+1012,2027-03-14,Occitanie,Bureau,Chaise,3,149.00
+1013,2027-03-20,Île-de-France,Bureau,Bureau assis-debout,1,399.00
+1014,2027-03-25,Hauts-de-France,Accessoires,Sacoche ordinateur,2,39.90
